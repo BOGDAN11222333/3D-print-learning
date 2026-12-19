@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+    <style>
+      .gear{fill:#e9eef5;stroke:#26384a;stroke-width:3}
+      .pitch{fill:none;stroke:#d04a35;stroke-width:2.5;stroke-dasharray:10 7}
+      .root{fill:none;stroke:#607d8b;stroke-width:2;stroke-dasharray:4 5}
+      .center{stroke:#333;stroke-width:1.5;stroke-dasharray:7 6}
+      .dim{stroke:#222;stroke-width:2;marker-start:url(#arrow);marker-end:url(#arrow)}
+      .ext{stroke:#555;stroke-width:1.5}
+      text{font-family:Arial,sans-serif;fill:#17212b}
+      .head{font-size:28px;font-weight:bold}
+      .label{font-size:21px}
+      .small{font-size:17px}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="white"/>
+  <text x="55" y="55" class="head">Two identical external spur gears — theoretical geometry</text>
+  <text x="55" y="88" class="label">m = 1 mm · Z₁ = Z₂ = 25 · pressure angle = 20° · standard, zero profile shift</text>
+
+  <!-- Simplified concentric reference circles; circles illustrate diameters, not tooth shape -->
+  <circle cx="330" cy="330" r="135" class="gear"/>
+  <circle cx="330" cy="330" r="125" class="pitch"/>
+  <circle cx="330" cy="330" r="112.5" class="root"/>
+  <circle cx="580" cy="330" r="135" class="gear"/>
+  <circle cx="580" cy="330" r="125" class="pitch"/>
+  <circle cx="580" cy="330" r="112.5" class="root"/>
+  <line x1="180" y1="330" x2="730" y2="330" class="center"/>
+  <line x1="330" y1="175" x2="330" y2="485" class="center"/>
+  <line x1="580" y1="175" x2="580" y2="485" class="center"/>
+  <circle cx="330" cy="330" r="5" fill="#17212b"/>
+  <circle cx="580" cy="330" r="5" fill="#17212b"/>
+  <text x="300" y="355" class="label">O₁</text>
+  <text x="550" y="355" class="label">O₂</text>
+
+  <!-- centre distance -->
+  <line x1="330" y1="505" x2="580" y2="505" class="dim"/>
+  <line x1="330" y1="475" x2="330" y2="525" class="ext"/>
+  <line x1="580" y1="475" x2="580" y2="525" class="ext"/>
+  <text x="455" y="540" text-anchor="middle" class="label">a = 25 mm</text>
+
+  <!-- outside diameter on gear 1 -->
+  <line x1="195" y1="330" x2="465" y2="330" class="dim"/>
+  <text x="330" y="310" text-anchor="middle" class="label">Dₐ = 27 mm</text>
+
+  <!-- legend -->
+  <line x1="790" y1="190" x2="850" y2="190" stroke="#26384a" stroke-width="4"/>
+  <text x="870" y="197" class="label">Outside circle: Dₐ = 27 mm</text>
+  <line x1="790" y1="235" x2="850" y2="235" class="pitch"/>
+  <text x="870" y="242" class="label">Pitch circle: D = 25 mm</text>
+  <line x1="790" y1="280" x2="850" y2="280" class="root"/>
+  <text x="870" y="287" class="label">Root circle: Df = 22.5 mm</text>
+  <text x="790" y="350" class="small">The pitch circles are tangent at the</text>
+  <text x="790" y="375" class="small">theoretical pitch point. Their centre</text>
+  <text x="790" y="400" class="small">distance is the sum of pitch radii.</text>
+  <text x="790" y="455" class="small">Schematic is explanatory and not a</text>
+  <text x="790" y="480" class="small">manufacturing tooth-profile drawing.</text>
+
+  <!-- envelope view -->
+  <text x="55" y="615" class="head">Overall outside envelope (side-by-side equal gears)</text>
+  <rect x="145" y="640" width="520" height="104" fill="#f7f9fb" stroke="#26384a" stroke-width="2"/>
+  <circle cx="280" cy="692" r="52" fill="#e9eef5" stroke="#26384a" stroke-width="2"/>
+  <circle cx="530" cy="692" r="52" fill="#e9eef5" stroke="#26384a" stroke-width="2"/>
+  <line x1="280" y1="692" x2="530" y2="692" class="center"/>
+  <line x1="145" y1="625" x2="665" y2="625" class="dim"/>
+  <text x="405" y="616" text-anchor="middle" class="label">L = a + Dₐ = 52 mm</text>
+  <text x="690" y="700" class="label">W = Dₐ = 27 mm</text>
+</svg>
