@@ -1,68 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
-  <defs>
-    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
-    <style>
-      .gear{fill:#e9eef5;stroke:#26384a;stroke-width:3}
-      .pitch{fill:none;stroke:#d04a35;stroke-width:2.5;stroke-dasharray:10 7}
-      .root{fill:none;stroke:#607d8b;stroke-width:2;stroke-dasharray:4 5}
-      .center{stroke:#333;stroke-width:1.5;stroke-dasharray:7 6}
-      .dim{stroke:#222;stroke-width:2;marker-start:url(#arrow);marker-end:url(#arrow)}
-      .ext{stroke:#555;stroke-width:1.5}
-      text{font-family:Arial,sans-serif;fill:#17212b}
-      .head{font-size:28px;font-weight:bold}
-      .label{font-size:21px}
-      .small{font-size:17px}
-    </style>
-  </defs>
-  <rect width="1200" height="760" fill="white"/>
-  <text x="55" y="55" class="head">Two identical external spur gears — theoretical geometry</text>
-  <text x="55" y="88" class="label">m = 1 mm · Z₁ = Z₂ = 25 · pressure angle = 20° · standard, zero profile shift</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#263442"/></marker>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#1e2b38}
+    .title{font-size:34px;font-weight:700}.subtitle{font-size:20px;fill:#425466}
+    .label{font-size:21px;font-weight:600}.note{font-size:17px;fill:#425466}
+    .outline{fill:#eef3f8;stroke:#263f55;stroke-width:4}
+    .pitch{fill:none;stroke:#d45a45;stroke-width:3;stroke-dasharray:13 8}
+    .root{fill:none;stroke:#688395;stroke-width:2.5;stroke-dasharray:5 7}
+    .axis{stroke:#657786;stroke-width:1.8;stroke-dasharray:9 7}
+    .dim{stroke:#263442;stroke-width:2;marker-start:url(#arr);marker-end:url(#arr)}
+    .ext{stroke:#657786;stroke-width:1.6}
+    .panel{fill:#fbfcfe;stroke:#d6e0e8;stroke-width:2}
+  </style>
+</defs>
+<rect width="1400" height="900" fill="#ffffff"/>
+<text x="60" y="65" class="title">THEORETICAL GEOMETRY — TWO IDENTICAL SPUR GEARS</text>
+<text x="60" y="101" class="subtitle">Standard external involute gears · module m = 1 mm · 25 teeth each · pressure angle α = 20° · zero profile shift</text>
 
-  <!-- Simplified concentric reference circles; circles illustrate diameters, not tooth shape -->
-  <circle cx="330" cy="330" r="135" class="gear"/>
-  <circle cx="330" cy="330" r="125" class="pitch"/>
-  <circle cx="330" cy="330" r="112.5" class="root"/>
-  <circle cx="580" cy="330" r="135" class="gear"/>
-  <circle cx="580" cy="330" r="125" class="pitch"/>
-  <circle cx="580" cy="330" r="112.5" class="root"/>
-  <line x1="180" y1="330" x2="730" y2="330" class="center"/>
-  <line x1="330" y1="175" x2="330" y2="485" class="center"/>
-  <line x1="580" y1="175" x2="580" y2="485" class="center"/>
-  <circle cx="330" cy="330" r="5" fill="#17212b"/>
-  <circle cx="580" cy="330" r="5" fill="#17212b"/>
-  <text x="300" y="355" class="label">O₁</text>
-  <text x="550" y="355" class="label">O₂</text>
+<rect x="45" y="135" width="1310" height="490" rx="18" class="panel"/>
+<text x="80" y="180" class="label">1. Reference diameters and shaft centre distance</text>
 
-  <!-- centre distance -->
-  <line x1="330" y1="505" x2="580" y2="505" class="dim"/>
-  <line x1="330" y1="475" x2="330" y2="525" class="ext"/>
-  <line x1="580" y1="475" x2="580" y2="525" class="ext"/>
-  <text x="455" y="540" text-anchor="middle" class="label">a = 25 mm</text>
+<!-- Two gears, drawn as reference-circle envelopes -->
+<circle cx="390" cy="380" r="162" class="outline"/>
+<circle cx="390" cy="380" r="150" class="pitch"/>
+<circle cx="390" cy="380" r="135" class="root"/>
+<circle cx="690" cy="380" r="162" class="outline"/>
+<circle cx="690" cy="380" r="150" class="pitch"/>
+<circle cx="690" cy="380" r="135" class="root"/>
+<line x1="185" y1="380" x2="895" y2="380" class="axis"/>
+<line x1="390" y1="195" x2="390" y2="565" class="axis"/>
+<line x1="690" y1="195" x2="690" y2="565" class="axis"/>
+<circle cx="390" cy="380" r="6" fill="#1e2b38"/>
+<circle cx="690" cy="380" r="6" fill="#1e2b38"/>
+<text x="365" y="415" class="label">O₁</text><text x="665" y="415" class="label">O₂</text>
 
-  <!-- outside diameter on gear 1 -->
-  <line x1="195" y1="330" x2="465" y2="330" class="dim"/>
-  <text x="330" y="310" text-anchor="middle" class="label">Dₐ = 27 mm</text>
+<!-- Centre distance dimension -->
+<line x1="390" y1="565" x2="390" y2="590" class="ext"/>
+<line x1="690" y1="565" x2="690" y2="590" class="ext"/>
+<line x1="390" y1="580" x2="690" y2="580" class="dim"/>
+<text x="540" y="570" text-anchor="middle" class="label">a = 25.00 mm</text>
 
-  <!-- legend -->
-  <line x1="790" y1="190" x2="850" y2="190" stroke="#26384a" stroke-width="4"/>
-  <text x="870" y="197" class="label">Outside circle: Dₐ = 27 mm</text>
-  <line x1="790" y1="235" x2="850" y2="235" class="pitch"/>
-  <text x="870" y="242" class="label">Pitch circle: D = 25 mm</text>
-  <line x1="790" y1="280" x2="850" y2="280" class="root"/>
-  <text x="870" y="287" class="label">Root circle: Df = 22.5 mm</text>
-  <text x="790" y="350" class="small">The pitch circles are tangent at the</text>
-  <text x="790" y="375" class="small">theoretical pitch point. Their centre</text>
-  <text x="790" y="400" class="small">distance is the sum of pitch radii.</text>
-  <text x="790" y="455" class="small">Schematic is explanatory and not a</text>
-  <text x="790" y="480" class="small">manufacturing tooth-profile drawing.</text>
+<!-- Diameter callout -->
+<line x1="228" y1="380" x2="552" y2="380" class="dim"/>
+<rect x="320" y="342" width="140" height="30" fill="#eef3f8"/>
+<text x="390" y="365" text-anchor="middle" class="label">Dₐ = 27 mm</text>
 
-  <!-- envelope view -->
-  <text x="55" y="615" class="head">Overall outside envelope (side-by-side equal gears)</text>
-  <rect x="145" y="640" width="520" height="104" fill="#f7f9fb" stroke="#26384a" stroke-width="2"/>
-  <circle cx="280" cy="692" r="52" fill="#e9eef5" stroke="#26384a" stroke-width="2"/>
-  <circle cx="530" cy="692" r="52" fill="#e9eef5" stroke="#26384a" stroke-width="2"/>
-  <line x1="280" y1="692" x2="530" y2="692" class="center"/>
-  <line x1="145" y1="625" x2="665" y2="625" class="dim"/>
-  <text x="405" y="616" text-anchor="middle" class="label">L = a + Dₐ = 52 mm</text>
-  <text x="690" y="700" class="label">W = Dₐ = 27 mm</text>
+<!-- Legend and values -->
+<line x1="970" y1="245" x2="1030" y2="245" stroke="#263f55" stroke-width="5"/>
+<text x="1050" y="252" class="label">Outside diameter Dₐ = 27.00 mm</text>
+<line x1="970" y1="300" x2="1030" y2="300" class="pitch"/>
+<text x="1050" y="307" class="label">Pitch diameter d = 25.00 mm</text>
+<line x1="970" y1="355" x2="1030" y2="355" class="root"/>
+<text x="1050" y="362" class="label">Root diameter df = 22.50 mm</text>
+<text x="970" y="435" class="note">The dashed pitch circles touch</text>
+<text x="970" y="461" class="note">at the theoretical pitch point.</text>
+<text x="970" y="505" class="note">Circles show reference diameters;</text>
+<text x="970" y="531" class="note">tooth profiles are intentionally omitted.</text>
+
+<rect x="45" y="655" width="1310" height="205" rx="18" class="panel"/>
+<text x="80" y="700" class="label">2. Maximum outside envelope of the pair</text>
+<!-- True envelope: circles with centres 300 apart and radius 162; bounding rectangle width 624 -->
+<rect x="180" y="730" width="624" height="108" fill="#f3f6f9" stroke="#263f55" stroke-width="2"/>
+<circle cx="342" cy="784" r="54" fill="#e5edf4" stroke="#263f55" stroke-width="2.5"/>
+<circle cx="642" cy="784" r="54" fill="#e5edf4" stroke="#263f55" stroke-width="2.5"/>
+<line x1="342" y1="784" x2="642" y2="784" class="axis"/>
+<line x1="180" y1="718" x2="804" y2="718" class="dim"/>
+<text x="492" y="710" text-anchor="middle" class="label">L = a + Dₐ = 52.00 mm</text>
+<line x1="825" y1="730" x2="825" y2="838" class="dim"/>
+<text x="850" y="790" class="label">W = Dₐ = 27.00 mm</text>
+<text x="970" y="765" class="label">Rmax = a + Dₐ/2</text>
+<text x="970" y="800" class="label">= 38.50 mm</text>
+<text x="970" y="835" class="note">Envelope is for two equal gears</text>
+<text x="970" y="857" class="note">with centres on one horizontal axis.</text>
 </svg>
