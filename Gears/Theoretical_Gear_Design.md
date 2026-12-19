@@ -96,8 +96,6 @@ For identical gears, where `Z1 = Z2 = Z`:
 
 Reference pair: `a = 1 × 25 = 25 mm`.
 
-![Gear pair geometry](gear_pair_schematic.svg)
-
 **Important:** The centre distance above is the theoretical standard reference value. Backlash, profile shift, tooth-thickness allowance and manufacturing clearances can affect the selected working centre distance in a real design. Those effects are intentionally excluded from Revision 0.
 
 ## 5. Overall outside envelope of the pair
